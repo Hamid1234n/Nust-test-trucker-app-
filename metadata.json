@@ -1,0 +1,6 @@
+{
+  "name": "Hamid students Goal trucker app",
+  "description": "The ultimate NUST entry test (NET) prep & tech-skill tracker designed for Hamid Ali to balance Math, Physics, English, Python, AI, and Robotics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
